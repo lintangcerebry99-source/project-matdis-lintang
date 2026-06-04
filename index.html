@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operasi Hitung Matriks - Matematika Diskrit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-bracket">[</span>M<span class="logo-bracket">]</span>
+        <span class="logo-text">MatriksKu</span>
+      </div>
+      <div class="nav-menu">
+        <a href="#materi">Materi</a>
+        <a href="#kalkulator">Kalkulator</a>
+        <a href="#contoh">Contoh Soal</a>
+        <a href="#kuis">Kuis</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="badge">✦ Matematika Diskrit</p>
+        <h1>Operasi Hitung<br/><em>pada Matriks</em></h1>
+        <p>
+          Pelajari penjumlahan, pengurangan, dan perkalian matriks secara interaktif.
+          Gunakan kalkulator untuk mencoba langsung dengan matriks buatanmu sendiri.
+        </p>
+        <div class="hero-cta">
+          <a href="#kalkulator" class="btn-primary">Coba Kalkulator →</a>
+          <a href="#materi" class="btn-outline">Lihat Materi</a>
+        </div>
+      </div>
+
+      <div class="matrix-visual">
+        <div class="matrix-box float-anim">
+          <div class="matrix-label">A</div>
+          <div class="matrix-grid">
+            <span>2</span><span>5</span><span>1</span>
+            <span>0</span><span>3</span><span>7</span>
+            <span>4</span><span>1</span><span>6</span>
+          </div>
+        </div>
+        <div class="op-sign">×</div>
+        <div class="matrix-box float-anim-delay">
+          <div class="matrix-label">B</div>
+          <div class="matrix-grid">
+            <span>1</span><span>0</span><span>2</span>
+            <span>3</span><span>4</span><span>1</span>
+            <span>2</span><span>1</span><span>5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><span>3</span><p>Jenis Operasi</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span>5</span><p>Contoh Soal</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span>5</span><p>Soal Kuis</p></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== MATERI ===================== -->
+    <section id="materi" class="section">
+      <div class="section-header">
+        <span class="section-tag">01 — Materi</span>
+        <h2>Dasar Operasi Matriks</h2>
+        <p class="section-desc">Pahami konsep dan aturan setiap operasi hitung pada matriks sebelum mencoba kalkulator.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card card-accent-teal">
+          <div class="card-icon">▦</div>
+          <h3>Apa itu Matriks?</h3>
+          <p>Matriks adalah susunan bilangan berbentuk persegi panjang yang diatur dalam baris dan kolom, ditulis di dalam kurung siku atau kurung biasa.</p>
+          <div class="formula-small">A = [a<sub>ij</sub>]<sub>m×n</sub></div>
+        </div>
+
+        <div class="card card-accent-blue">
+          <div class="card-icon">+</div>
+          <h3>Penjumlahan Matriks</h3>
+          <p>Dua matriks dapat dijumlahkan jika memiliki <strong>ordo yang sama</strong>. Penjumlahan dilakukan elemen per elemen pada posisi yang sama.</p>
+          <div class="formula-small">(A + B)<sub>ij</sub> = a<sub>ij</sub> + b<sub>ij</sub></div>
+        </div>
+
+        <div class="card card-accent-purple">
+          <div class="card-icon">−</div>
+          <h3>Pengurangan Matriks</h3>
+          <p>Seperti penjumlahan, pengurangan juga memerlukan <strong>ordo yang sama</strong>. Setiap elemen matriks A dikurangi elemen matriks B yang seletak.</p>
+          <div class="formula-small">(A − B)<sub>ij</sub> = a<sub>ij</sub> − b<sub>ij</sub></div>
+        </div>
+
+        <div class="card card-accent-orange">
+          <div class="card-icon">×</div>
+          <h3>Perkalian Matriks</h3>
+          <p>Matriks A (m×n) dapat dikalikan B (n×p) hanya jika <strong>jumlah kolom A = jumlah baris B</strong>. Hasilnya adalah matriks berukuran m×p.</p>
+          <div class="formula-small">(A × B)<sub>ij</sub> = Σ a<sub>ik</sub>·b<sub>kj</sub></div>
+        </div>
+      </div>
+
+      <!-- Aturan Khusus -->
+      <div class="rules-box">
+        <h3>📌 Sifat-Sifat Penting</h3>
+        <div class="rules-grid">
+          <div class="rule-item">
+            <span class="rule-icon">✓</span>
+            <div>
+              <strong>Komutatif Penjumlahan</strong>
+              <p>A + B = B + A</p>
+            </div>
+          </div>
+          <div class="rule-item">
+            <span class="rule-icon">✓</span>
+            <div>
+              <strong>Asosiatif Penjumlahan</strong>
+              <p>(A + B) + C = A + (B + C)</p>
+            </div>
+          </div>
+          <div class="rule-item">
+            <span class="rule-icon">✗</span>
+            <div>
+              <strong>Perkalian TIDAK Komutatif</strong>
+              <p>A × B ≠ B × A (umumnya)</p>
+            </div>
+          </div>
+          <div class="rule-item">
+            <span class="rule-icon">✓</span>
+            <div>
+              <strong>Distributif</strong>
+              <p>A × (B + C) = A×B + A×C</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KALKULATOR ===================== -->
+    <section id="kalkulator" class="section calculator-section">
+      <div class="section-header">
+        <span class="section-tag">02 — Kalkulator</span>
+        <h2>Kalkulator Matriks</h2>
+        <p class="section-desc">Masukkan ukuran dan nilai matriks, lalu pilih operasi yang ingin dihitung.</p>
+      </div>
+
+      <div class="calculator-box">
+        <!-- Pilih Operasi -->
+        <div class="op-selector">
+          <button class="op-btn active" id="btnTambah" onclick="setOperasi('tambah')">A + B</button>
+          <button class="op-btn" id="btnKurang" onclick="setOperasi('kurang')">A − B</button>
+          <button class="op-btn" id="btnKali" onclick="setOperasi('kali')">A × B</button>
+          <button class="op-btn" id="btnSkalar" onclick="setOperasi('skalar')">k · A</button>
+        </div>
+
+        <!-- Pilih Ukuran -->
+        <div class="size-selector" id="sizeSelector">
+          <div class="size-group">
+            <label>Ukuran Matriks A</label>
+            <div class="size-inputs">
+              <input type="number" id="rowsA" min="1" max="4" value="2" onchange="buatGrid()"> ×
+              <input type="number" id="colsA" min="1" max="4" value="2" onchange="buatGrid()">
+            </div>
+          </div>
+          <div class="size-group" id="sizeBGroup">
+            <label>Ukuran Matriks B</label>
+            <div class="size-inputs">
+              <input type="number" id="rowsB" min="1" max="4" value="2" onchange="buatGrid()"> ×
+              <input type="number" id="colsB" min="1" max="4" value="2" onchange="buatGrid()">
+            </div>
+          </div>
+          <div class="size-group" id="skalarGroup" style="display:none">
+            <label>Nilai Skalar (k)</label>
+            <input type="number" id="nilaiSkalar" value="2" style="width:80px">
+          </div>
+        </div>
+
+        <!-- Grid Input -->
+        <div class="matrices-input">
+          <div class="matrix-input-block">
+            <h4>Matriks A</h4>
+            <div id="gridA" class="matrix-input-grid"></div>
+          </div>
+          <div class="matrix-op-label" id="opLabel">+</div>
+          <div class="matrix-input-block" id="matrixBBlock">
+            <h4>Matriks B</h4>
+            <div id="gridB" class="matrix-input-grid"></div>
+          </div>
+        </div>
+
+        <div class="calc-actions">
+          <button onclick="hitungOperasi()" class="btn-primary">Hitung →</button>
+          <button onclick="isiContohKalk()" class="btn-secondary">Isi Contoh</button>
+          <button onclick="resetKalkulator()" class="btn-danger">Reset</button>
+        </div>
+
+        <div id="hasilKalkulator" class="result-box"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTOH SOAL ===================== -->
+    <section id="contoh" class="section">
+      <div class="section-header">
+        <span class="section-tag">03 — Contoh Soal</span>
+        <h2>Contoh Soal & Pembuktian</h2>
+        <p class="section-desc">Klik setiap soal untuk melihat langkah-langkah penyelesaian lengkap.</p>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-btn" onclick="toggleContoh(1)">
+            <span class="acc-num">01</span>
+            <span>Penjumlahan Matriks 2×2</span>
+            <span class="acc-arrow">↓</span>
+          </button>
+          <div id="contoh1" class="accordion-content">
+            <p><strong>Soal:</strong> Diketahui A = [[1, 2], [3, 4]] dan B = [[5, 6], [7, 8]]. Hitunglah A + B!</p>
+            <p><strong>Penyelesaian:</strong></p>
+            <div class="sol-steps">
+              <div class="sol-matrices">
+                <div class="sol-mat"><div class="mat-label">A</div>
+                  <table><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table>
+                </div>
+                <span>+</span>
+                <div class="sol-mat"><div class="mat-label">B</div>
+                  <table><tr><td>5</td><td>6</td></tr><tr><td>7</td><td>8</td></tr></table>
+                </div>
+                <span>=</span>
+                <div class="sol-mat result-mat"><div class="mat-label">A + B</div>
+                  <table><tr><td>6</td><td>8</td></tr><tr><td>10</td><td>12</td></tr></table>
+                </div>
+              </div>
+              <ul>
+                <li>Posisi (1,1): 1 + 5 = 6</li>
+                <li>Posisi (1,2): 2 + 6 = 8</li>
+                <li>Posisi (2,1): 3 + 7 = 10</li>
+                <li>Posisi (2,2): 4 + 8 = 12</li>
+              </ul>
+            </div>
+            <p class="kesimpulan">✓ Penjumlahan berhasil karena kedua matriks berordo 2×2.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-btn" onclick="toggleContoh(2)">
+            <span class="acc-num">02</span>
+            <span>Pengurangan Matriks 2×2</span>
+            <span class="acc-arrow">↓</span>
+          </button>
+          <div id="contoh2" class="accordion-content">
+            <p><strong>Soal:</strong> Diketahui A = [[7, 3], [5, 9]] dan B = [[2, 1], [4, 6]]. Hitunglah A − B!</p>
+            <div class="sol-steps">
+              <div class="sol-matrices">
+                <div class="sol-mat"><div class="mat-label">A</div>
+                  <table><tr><td>7</td><td>3</td></tr><tr><td>5</td><td>9</td></tr></table>
+                </div>
+                <span>−</span>
+                <div class="sol-mat"><div class="mat-label">B</div>
+                  <table><tr><td>2</td><td>1</td></tr><tr><td>4</td><td>6</td></tr></table>
+                </div>
+                <span>=</span>
+                <div class="sol-mat result-mat"><div class="mat-label">A − B</div>
+                  <table><tr><td>5</td><td>2</td></tr><tr><td>1</td><td>3</td></tr></table>
+                </div>
+              </div>
+              <ul>
+                <li>Posisi (1,1): 7 − 2 = 5</li>
+                <li>Posisi (1,2): 3 − 1 = 2</li>
+                <li>Posisi (2,1): 5 − 4 = 1</li>
+                <li>Posisi (2,2): 9 − 6 = 3</li>
+              </ul>
+            </div>
+            <p class="kesimpulan">✓ Pengurangan valid karena ordo A dan B sama (2×2).</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-btn" onclick="toggleContoh(3)">
+            <span class="acc-num">03</span>
+            <span>Perkalian Matriks 2×2</span>
+            <span class="acc-arrow">↓</span>
+          </button>
+          <div id="contoh3" class="accordion-content">
+            <p><strong>Soal:</strong> Diketahui A = [[1, 2], [3, 4]] dan B = [[2, 0], [1, 3]]. Hitunglah A × B!</p>
+            <div class="sol-steps">
+              <div class="sol-matrices">
+                <div class="sol-mat"><div class="mat-label">A</div>
+                  <table><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table>
+                </div>
+                <span>×</span>
+                <div class="sol-mat"><div class="mat-label">B</div>
+                  <table><tr><td>2</td><td>0</td></tr><tr><td>1</td><td>3</td></tr></table>
+                </div>
+                <span>=</span>
+                <div class="sol-mat result-mat"><div class="mat-label">A × B</div>
+                  <table><tr><td>4</td><td>6</td></tr><tr><td>10</td><td>12</td></tr></table>
+                </div>
+              </div>
+              <ul>
+                <li>(1,1): 1×2 + 2×1 = 2 + 2 = 4</li>
+                <li>(1,2): 1×0 + 2×3 = 0 + 6 = 6</li>
+                <li>(2,1): 3×2 + 4×1 = 6 + 4 = 10</li>
+                <li>(2,2): 3×0 + 4×3 = 0 + 12 = 12</li>
+              </ul>
+            </div>
+            <p class="kesimpulan">✓ Perkalian valid: kolom A (2) = baris B (2). Hasil berordo 2×2.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-btn" onclick="toggleContoh(4)">
+            <span class="acc-num">04</span>
+            <span>Perkalian Matriks 2×3 dan 3×2</span>
+            <span class="acc-arrow">↓</span>
+          </button>
+          <div id="contoh4" class="accordion-content">
+            <p><strong>Soal:</strong> Diketahui A (2×3) = [[1, 0, 2], [3, 1, 4]] dan B (3×2) = [[2, 1], [0, 3], [1, 2]]. Hitunglah A × B!</p>
+            <div class="sol-steps">
+              <ul>
+                <li>(1,1): 1×2 + 0×0 + 2×1 = 2 + 0 + 2 = <strong>4</strong></li>
+                <li>(1,2): 1×1 + 0×3 + 2×2 = 1 + 0 + 4 = <strong>5</strong></li>
+                <li>(2,1): 3×2 + 1×0 + 4×1 = 6 + 0 + 4 = <strong>10</strong></li>
+                <li>(2,2): 3×1 + 1×3 + 4×2 = 3 + 3 + 8 = <strong>14</strong></li>
+              </ul>
+              <div class="sol-matrices">
+                <div class="sol-mat result-mat"><div class="mat-label">Hasil A × B (2×2)</div>
+                  <table><tr><td>4</td><td>5</td></tr><tr><td>10</td><td>14</td></tr></table>
+                </div>
+              </div>
+            </div>
+            <p class="kesimpulan">✓ A (2×3) × B (3×2) menghasilkan matriks 2×2.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-btn" onclick="toggleContoh(5)">
+            <span class="acc-num">05</span>
+            <span>Perkalian Skalar</span>
+            <span class="acc-arrow">↓</span>
+          </button>
+          <div id="contoh5" class="accordion-content">
+            <p><strong>Soal:</strong> Diketahui k = 3 dan A = [[2, 4], [1, 5]]. Hitunglah k · A!</p>
+            <div class="sol-steps">
+              <div class="sol-matrices">
+                <span style="font-size:24px;font-weight:700;">3 ×</span>
+                <div class="sol-mat"><div class="mat-label">A</div>
+                  <table><tr><td>2</td><td>4</td></tr><tr><td>1</td><td>5</td></tr></table>
+                </div>
+                <span>=</span>
+                <div class="sol-mat result-mat"><div class="mat-label">3A</div>
+                  <table><tr><td>6</td><td>12</td></tr><tr><td>3</td><td>15</td></tr></table>
+                </div>
+              </div>
+              <ul>
+                <li>Setiap elemen dikalikan dengan k = 3</li>
+                <li>3 × 2 = 6 ; 3 × 4 = 12</li>
+                <li>3 × 1 = 3 ; 3 × 5 = 15</li>
+              </ul>
+            </div>
+            <p class="kesimpulan">✓ Perkalian skalar dilakukan dengan mengalikan setiap elemen matriks dengan nilai k.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KUIS ===================== -->
+    <section id="kuis" class="section quiz-section">
+      <div class="section-header">
+        <span class="section-tag">04 — Kuis</span>
+        <h2>Uji Pemahamanmu</h2>
+        <p class="section-desc">Jawab 5 pertanyaan berikut untuk menguji pemahaman tentang operasi matriks.</p>
+      </div>
+
+      <div class="quiz-container">
+        <div class="quiz-card">
+          <div class="quiz-num">01</div>
+          <p>Dua matriks dapat dijumlahkan jika memiliki <strong>___</strong> yang sama.</p>
+          <input type="text" id="q1" placeholder="Jawaban kamu..." />
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-num">02</div>
+          <p>Apakah matriks A (2×3) dapat dikalikan dengan matriks B (3×4)?</p>
+          <input type="text" id="q2" placeholder="Ya / Tidak" />
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-num">03</div>
+          <p>Jika A (2×3) dikali B (3×4), berapa ordo matriks hasilnya?</p>
+          <input type="text" id="q3" placeholder="Contoh: 2x3" />
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-num">04</div>
+          <p>Apakah perkalian matriks bersifat komutatif, yaitu A × B = B × A?</p>
+          <input type="text" id="q4" placeholder="Ya / Tidak" />
+        </div>
+
+        <div class="quiz-card">
+          <div class="quiz-num">05</div>
+          <p>Jika k = 2 dan A = [[3, 1], [4, 2]], berapakah elemen (1,1) dari 2A?</p>
+          <input type="text" id="q5" placeholder="Jawaban angka" />
+        </div>
+
+        <button onclick="cekKuis()" class="btn-primary">Cek Jawaban →</button>
+        <div id="hasilKuis" class="result-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">[</span>M<span class="logo-bracket">]</span> MatriksKu
+      </div>
+      <p>Website Interaktif Operasi Hitung Matriks — Matematika Diskrit</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
